@@ -36,7 +36,7 @@ I'm a passionate **Backend Developer** focused on building **scalable, secure, a
 ### Backend Developer
 
 <!--EXP_START-->
-**🗓️ Nov 2024 – Present (Nov 2026) · 2 Years of experience**
+**🗓️ Dec 2024 – Present (Dec 2026) · 2 Years of experience**
 <!--EXP_END-->
 
 - Developed **RESTful APIs** using Node.js and Express.js
@@ -63,7 +63,7 @@ I'm a passionate **Backend Developer** focused on building **scalable, secure, a
 | **Backend** | Node.js, Express.js, REST APIs, Mongoose |
 | **Database** | MongoDB, MySQL |
 | **Frontend** | HTML5, CSS3, React.js |
-| **Tools & Deployment** | Git & GitHub, Postman, VS Code, AWS EC2, PM2, Hostinger |
+| **Tools & Deployment** | Git & GitHub, Postman, VS Code, AWS EC2, PM2, Hostinger,Vercel,Render |
 
 ---
 
@@ -71,11 +71,11 @@ I'm a passionate **Backend Developer** focused on building **scalable, secure, a
 
 | Project | Description | Tech |
 |---|---|---|
-| 📱 **Mobilink** | Backend APIs and subscription management | `Node.js` `Express` `MongoDB` |
+| 📱 **Mobilink** | Backend APIs and subscription management | `Node.js` `Express` `MongoDB` `Python` `AWS`   |
 | 🥦 **Vegiffy** | Backend development and API integration | `Node.js` `Express` `MongoDB` |
 | 🏛️ **Political App** | Subscription plans, user management and admin APIs | `Node.js` `Express` `MongoDB` |
 | 📊 **PMS CRM** | Backend development and server deployment | `Node.js` `Express` `PM2` |
-
+| ** 15+ Apps and Websites **
 ---
 
 ## 📊 GitHub Activity
